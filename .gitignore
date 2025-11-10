@@ -1,0 +1,7 @@
+# Aqui ignoramos pastas
+
+\bin
+\obj
+\.vs
+
+# Aqui ignoramos os arquivos
